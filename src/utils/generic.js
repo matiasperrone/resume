@@ -3,6 +3,8 @@ import { stripMDTags } from "@/helpers/string";
 
 export const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL || "https://resume.matiasperrone.com";
+export const FRACTIONAL_SITE_URL =
+  process.env.NEXT_PUBLIC_FRACTIONAL_SITE_URL || "https://matiasperrone.com";
 export const SITE_URL_EN = process.env.NEXT_PUBLIC_SITE_URL_EN || SITE_URL;
 export const SITE_URL_ES =
   process.env.NEXT_PUBLIC_SITE_URL_ES || SITE_URL + "/es";
@@ -56,6 +58,49 @@ export const generateMetadata = async ({
         },
       ],
       locale: OG_LOCALES[lang] ?? OG_LOCALES.en,
+      type: "website",
+    },
+  };
+};
+
+const GENERATE_METADATA_FRACTIONAL_TITLE = "Fractional CTO - Book a meeting";
+const GENERATE_METADATA_FRACTIONAL_DESCRIPTION =
+  "Book a meeting with Matias Perrone, a fractional CTO, software architect, and senior full-stack developer.";
+export const generateMetadataFractional = async ({
+  title = GENERATE_METADATA_FRACTIONAL_TITLE,
+  ogtitle = GENERATE_METADATA_FRACTIONAL_TITLE,
+  description = GENERATE_METADATA_FRACTIONAL_DESCRIPTION,
+  canonical = FRACTIONAL_SITE_URL + "/fractional",
+}) => {
+  return {
+    title,
+    description,
+    keywords:
+      "fractional CTO, software architect, senior full-stack developer, web applications, development teams, technical guidance, startups, established companies",
+    alternates: {
+      canonical,
+    },
+    icons: {
+      icon: [
+        { url: "/favicon_64.ico", sizes: "64x64", type: "image/x-icon" },
+        { url: "/favicon_128.ico", sizes: "128x128", type: "image/x-icon" },
+      ],
+      shortcut: "/favicon_64.ico",
+    },
+    openGraph: {
+      title: ogtitle,
+      description: description,
+      url: canonical,
+      siteName: title,
+      images: [
+        {
+          url: `${FRACTIONAL_SITE_URL}/images/matias_470x470.webp`,
+          width: 1200,
+          height: 1200,
+          alt: ogtitle,
+        },
+      ],
+      locale: "en",
       type: "website",
     },
   };

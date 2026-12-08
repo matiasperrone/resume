@@ -1,3 +1,3 @@
-import AvailabilityLayout from '@/components/layouts/AvailabilityLayout/AvailabilityLayout';
+import AvailabilityLayout from '@/components/layouts/AvailabilityLayout';
 
 export default AvailabilityLayout;
