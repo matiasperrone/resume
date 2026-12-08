@@ -1,7 +1,4 @@
-import { generateMetadataFractional } from '@/utils/generic'
 import './fractional.layout.css'
-
-export const generateMetadata = generateMetadataFractional
 
 const FractionalLayout = ({ children }) => {
 
