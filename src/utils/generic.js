@@ -66,17 +66,19 @@ export const generateMetadata = async ({
 const GENERATE_METADATA_FRACTIONAL_TITLE = "Fractional CTO - Book a meeting";
 const GENERATE_METADATA_FRACTIONAL_DESCRIPTION =
   "Book a meeting with Matias Perrone, a fractional CTO, software architect, and senior full-stack developer.";
+const GENERATE_METADATA_FRACTIONAL_KEYWORDS =
+  "fractional CTO, software architect, senior full-stack developer, web applications, development teams, technical guidance, startups, established companies";
 export const generateMetadataFractional = async ({
   title = GENERATE_METADATA_FRACTIONAL_TITLE,
   ogtitle = GENERATE_METADATA_FRACTIONAL_TITLE,
   description = GENERATE_METADATA_FRACTIONAL_DESCRIPTION,
+  keywords = GENERATE_METADATA_FRACTIONAL_KEYWORDS,
   canonical = FRACTIONAL_SITE_URL + "/fractional",
 }) => {
   return {
     title,
     description,
-    keywords:
-      "fractional CTO, software architect, senior full-stack developer, web applications, development teams, technical guidance, startups, established companies",
+    keywords,
     alternates: {
       canonical,
     },
