@@ -6,7 +6,7 @@ const METADATA_AVAILABILITY = {
   ogtitle: "Matias Perrone - Availability",
   description: "Matias Perrone - Availability",
   keywords: "Matias Perrone, availability, software architect, senior full-stack developer, web applications, development teams, technical guidance, startups, established companies",
-  canonical: FRACTIONAL_SITE_URL + "/fractional",
+  canonical: FRACTIONAL_SITE_URL + "/availability",
 }
 
 export const generateMetadata = () => generateMetadataFractional(METADATA_AVAILABILITY)
