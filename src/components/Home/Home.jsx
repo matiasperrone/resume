@@ -150,6 +150,16 @@ export default function Home() {
             {technologiesLogosList}
           </div>
           <div className="text-center">{work.technologies.map(technology => technology.name).join(", ")}</div>
+          {work.skills?.length > 0 && (
+            <div className="core-skills">
+              <h4 className="text-capitalize mt-3"><Translate text="core skills" /></h4>
+              <ul>
+                {work.skills.map((skill, ix) => (
+                  <li key={`skill-${ix}`} dangerouslySetInnerHTML={{ __html: convertMDTags(skill) }} />
+                ))}
+              </ul>
+            </div>
+          )}
         </section>
         <section className="work-experiences">
           <div className="work-experiences-print-header">
@@ -164,6 +174,16 @@ export default function Home() {
             </ShowHide>
           </div>
         </section>
+        {work.projects?.length > 0 && (
+          <section className="projects">
+            <h3><Translate text="open-source and personal projects" /></h3>
+            <ul>
+              {work.projects.map((project, ix) => (
+                <li key={`project-${ix}`} dangerouslySetInnerHTML={{ __html: convertMDTags(project) }} />
+              ))}
+            </ul>
+          </section>
+        )}
       </div >
     </div >
   )

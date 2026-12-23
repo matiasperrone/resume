@@ -3,17 +3,15 @@
         "language": "English",
         "name": "Matias Perrone",
         "summary": [
-            "[b]Experienced Full Stack Developer Architecting Scalable Solutions[/b]",
-            "With over [b]20 years[/b] of experience in software development, I have built and led innovative web applications across multiple industries, including [b]SaaS, ecommerce, real estate, telecommunications, and temporary accommodation rental[/b]. My expertise spans [b]frontend and backend development[/b], software architecture, and leadership roles such as team lead, project manager, and founder.",
-            "I specialize in [b]PHP, Node, React, Next, Vue, Nuxt[/b], and database management with [b]MySQL, PostgreSQL, MongoDB, MariaDB, SQL Server, and Oracle[/b]. I also have [b]deep expertise[/b] in cloud computing ([b]AWS, Docker[/b]) and system scalability.",
-            "Holding a [b]college degree in System Analysis[/b], I thrive in [b]fast-paced environments[/b], solving complex technical challenges, optimizing performance, and mentoring teams to deliver high-impact solutions."
+            "Senior full-stack engineer with [b]more than 20 years[/b] of experience designing, building, and modernizing web platforms for companies in the USA, Latin America, the Middle East, and Europe. I combine hands-on delivery in [b]React, Next, Vue, Node, and PHP/Laravel[/b] with architecture, technical leadership, and founder experience.",
+            "My strongest results come from difficult, high-value situations: legacy systems that cannot be rewritten all at once, greenfield products that must reach market fast, and platforms with performance or scale problems. I have cut a Shopify storefront's time to interactive from [b]16s to 0.8s[/b], reverse engineered and documented [b]more than 1,200 undocumented API endpoints[/b] with OpenAPI, and built multi-tenant SaaS platforms, payment infrastructure, and calendar synchronization services from the ground up."
         ],
-        "title": "Senior Frontend and Backend Developer | Node, PHP, Javascript, Vue & React",
+        "title": "Senior Full-Stack Engineer and Software Architect | React, Next, Vue, Node, PHP/Laravel | Fractional CTO",
         "ogtitle": "Matias Perrone's Resume",
-        "keywords": "Matias Perrone, resume, CV, portfolio, web developer, software engineer, frontend developer, backend developer, Node, PHP, JavaScript, Vue, React",
+        "keywords": "Matias Perrone, resume, CV, Senior Full-Stack Engineer, Full Stack Developer, Software Architect, Fractional CTO, Tech Lead, Frontend Developer, Backend Developer, React, Next.js, Vue, Nuxt, Node.js, TypeScript, PHP, Laravel, Legacy Modernization, SaaS, Multi-tenant",
         "education": [
             {
-                "institution": "UTN - National Technology University",
+                "institution": "UTN - Universidad Tecnológica Nacional",
                 "address": "Buenos Aires, Argentina",
                 "dates": "From: 1997 - 2005",
                 "degree": "Systems Analyst",
@@ -113,45 +111,50 @@
                 "logo": "oracle.svg"
             }
         ],
+        "skills": [
+            "[b]Front-end:[/b] React, Next.js, Gatsby, Vue 2 and 3, Nuxt, TypeScript, JavaScript (ES2015+), HTML5, CSS/SCSS, Bootstrap, Tailwind CSS, Shopify (Liquid), PWAs and service workers",
+            "[b]Back-end:[/b] PHP 5 to 8, Laravel (5.x, 8.x to 12.x), CodeIgniter, Yii, Node.js, Bun, Python, Django, REST APIs, async messaging between services",
+            "[b]Data:[/b] MySQL, MariaDB, PostgreSQL, SQL Server, Oracle, MongoDB, Elasticsearch, BigQuery",
+            "[b]Cloud and DevOps:[/b] AWS (EC2, S3, RDS), Azure (SQL, MaxScale), Docker, Nginx, Laravel Forge, PM2, Netlify, GitHub Pages",
+            "[b]Architecture and quality:[/b] legacy modernization (strangler pattern), microservices, multi-tenant SaaS, OpenAPI/Swagger, OpenTelemetry, performance profiling, payment integrations (Braintree, PayPal, custom gateway)",
+            "[b]Ways of working:[/b] Scrum, requirements gathering, estimation and budgeting, client negotiation, mentoring, AI-assisted development (Claude Code)"
+        ],
         "languages": {
             "Spanish": "native",
-            "English": "fluid",
-            "Italian": "initial"
+            "English": "fluent",
+            "Italian": "basic"
         },
         "websites": {
             "LinkedIn": "https://www.linkedin.com/in/matiasperrone/",
             "GitHub": "https://www.github.com/matiasperrone/",
-            "GitHub 2": "https://www.github.com/matiasperrone-exo/",
             "Resume": "https://resume.matiasperrone.com/"
         },
         "jobs": [
             {
-                "company": "Contractor / Freelancer - USA, Mexico, Argentina and others",
-                "position": "Senior Full Stack Developer",
+                "company": "Independent Consultant - USA, Mexico, Argentina and others",
+                "position": "Senior Full-Stack Developer",
                 "dates": {
                     "from": "2007-05",
                     "to": null
                 },
                 "description": [
-                    "Clients needed clear project scope, realistic budgets, and defined milestones before technical work could begin, often with evolving requirements.",
-                    "I gather custom requirements directly with each client, estimate project scope, and negotiate budgets, payment schedules, and deliverables for every milestone.",
-                    "Once the budget is approved, I run a deeper technical and functional analysis, refining scope together with the client before design work begins.",
-                    "I deliver web environments and web services tailored to each client's needs, aligning technical design with business goals, which reduces scope misalignment and rework by front loading analysis and negotiation before development starts.",
-                    "[b]Some of the main clients:[/b]",
+                    "Ongoing independent practice, run alongside the full-time and contract roles listed below.",
                     [
-                        "Welcome2BA.com: Platform development from the ground up, Slack, Calendars Sync, Online Payments, agency management. Customized PHP CodeIgniter and jQuery, later Nuxt/Vue and PHP/Laravel.",
-                        "BairesApartments.com: Merged with welcome2ba.com, system migration toward the Welcome2BA platform.",
-                        "Fanyion.com: Startup, SaaS multi tenant platform created from the ground up, PHP Laravel API and Next frontend UI."
+                        "[b]Fanyion.com:[/b] built a multi-tenant SaaS platform from scratch with a Laravel API and a Next.js front end.",
+                        "[b]Welcome2BA.com:[/b] built the platform from the ground up (Slack integration, calendar sync, online payments, agency management), evolving it from CodeIgniter and jQuery to Nuxt/Vue and Laravel.",
+                        "[b]BairesApartments.com:[/b] migrated the system onto the Welcome2BA platform after the two companies merged.",
+                        "Run projects end to end: requirements gathering, scope estimation, budget and milestone negotiation, technical and functional analysis, delivery, and support.",
+                        "Front-load analysis and negotiation before development, which reduces scope misalignment and rework."
                     ]
                 ],
                 "techs": {
-                    "techs": "Typescript, React, Next, Vue, PHP, Node, Laravel, Docker",
-                    "Databases": "PostgreSQL, MongoDB, MySQL, Oracle, SQL Server."
+                    "techs": "TypeScript, React, Next.js, Vue, Nuxt, PHP, Laravel, Node, Docker",
+                    "Databases": "PostgreSQL, MySQL, MongoDB, SQL Server, Oracle"
                 }
             },
             {
-                "company": "Exomindset - USA",
-                "position": "Senior Full Stack Developer",
+                "company": "Exomindset - USA, remote",
+                "position": "Senior Full-Stack Developer",
                 "dates": {
                     "from": "2025-08",
                     "to": "2026-06"
@@ -161,36 +164,34 @@
                     "content": "OpenInfra Foundation (OpenStack) and FNTech"
                 },
                 "description": [
-                    "Migration of open source and private source code projects:",
                     [
-                        "Migrated legacy SilverStripe (PHP) pages to Gatsby (ReactJS), improving performance and maintainability through a decoupled JAMstack architecture.",
-                        "Integrated Decap CMS (formerly Netlify CMS) to preserve a familiar content editing workflow after the migration.",
-                        "Built standalone Gatsby microsites to support targeted initiatives without adding overhead to the core codebase.",
-                        "Reverse engineered and documented over 1200 undocumented API endpoints across Laravel (PHP) and Django (Python) services.",
-                        "Implemented OpenAPI (formerly Swagger) specifications for both APIs, creating a single source of truth that cut developer onboarding time and removed integration guesswork.",
-                        "Implemented Open Telemetry in the Laravel (PHP) APIs.",
-                        "Implemented Open Telemetry in the Django (Python) APIs."
+                        "Migrated legacy SilverStripe (PHP) pages to Gatsby (React) on a decoupled JAMstack architecture, improving performance and maintainability for open-source and private projects.",
+                        "Integrated Decap CMS (formerly Netlify CMS) so content editors kept a familiar workflow after the migration.",
+                        "Built standalone Gatsby microsites for targeted initiatives without adding overhead to the core codebase.",
+                        "Reverse engineered and documented [b]more than 1,200 undocumented endpoints[/b] across Laravel (PHP) and Django (Python) services.",
+                        "Authored OpenAPI specifications for both APIs, creating a single source of truth that shortened developer onboarding and removed integration guesswork.",
+                        "Instrumented the Laravel and Django APIs with OpenTelemetry for end-to-end observability."
                     ]
                 ],
-                "techs": "React, Gatsby, PHP, Laravel, Node, Docker, Decap CMS, Python, Django, OpenAPI, Open Telemetry"
+                "techs": "React, Gatsby, PHP, Laravel, Python, Django, Node, Docker, Decap CMS, OpenAPI, OpenTelemetry"
             },
             {
-                "company": "Command Link - USA",
-                "position": "Senior Full Stack Developer",
+                "company": "Command Link - USA, remote",
+                "position": "Senior Full-Stack Developer",
                 "dates": {
                     "from": "2024-05",
                     "to": "2025-05"
                 },
                 "description": [
                     [
-                        "SaaS multi tenant platform for network management and monitoring, with a complex architecture and several microservices.",
-                        "Modernized the legacy platform by embedding React applications, improving performance without a full rewrite.",
-                        "Built the integration layer connecting React and legacy applications so they work seamlessly together.",
-                        "Designed and developed APIs enabling async communication across company systems, reducing tight coupling and improving resilience.",
-                        "Scaffolded a new React development repository and multiple PHP Laravel API repositories, standardizing project setup and speeding up future development."
+                        "Worked on a multi-tenant SaaS platform for network management and monitoring, built on a complex microservices architecture.",
+                        "Modernized the legacy application by embedding React applications inside it, improving performance without a full rewrite.",
+                        "Built the integration layer that lets the React and legacy applications work together seamlessly.",
+                        "Designed and developed APIs for asynchronous communication across company systems, reducing tight coupling and improving resilience.",
+                        "Scaffolded a new React repository and several Laravel API repositories, standardizing project setup and speeding up future development."
                     ]
                 ],
-                "techs": "Typescript, React, PHP 8.X, Yii, Laravel, Docker, MySQL Server (Azure Max Scale), MS SQL Server (Azure)."
+                "techs": "TypeScript, React, PHP 8, Yii, Laravel, Docker, MySQL (Azure MaxScale), SQL Server (Azure)"
             },
             {
                 "company": "Globant - Argentina",
@@ -204,82 +205,72 @@
                     "content": "Kayanee.com"
                 },
                 "description": [
-                    "[b]Shopify[/b] project:",
                     [
-                        "Performance enhancement [b]from 16s to 0.8s load time[/b] to user interaction.",
-                        "Change Javascript code to enhance and improve performance to avoid locking times.",
-                        "Home page video loading [b]from 24s to <1s[/b] using advanced streaming techniques.",
-                        "Detect bottle necks on code to optimize.",
-                        "Keynote speaker in a performance seminar for junior developers."
+                        "Reduced the Shopify storefront's time to user interaction from [b]16s to 0.8s[/b] by profiling and removing JavaScript bottlenecks and main-thread blocking.",
+                        "Cut home page video load time from [b]24s to under 1s[/b] using advanced video streaming techniques.",
+                        "Delivered a performance seminar to junior developers as keynote speaker."
                     ]
                 ],
-                "techs": "Shopify, Liquid, Vanilla Javascript, HTML, jQuery, CSS."
+                "techs": "Shopify, Liquid, JavaScript, jQuery, HTML, CSS"
             },
             {
-                "company": "Pest Share - USA",
-                "position": "Senior Full Stack Developer",
+                "company": "Pest Share - USA, remote",
+                "position": "Senior Full-Stack Developer",
                 "dates": {
                     "from": "2023-03",
                     "to": "2023-09"
                 },
                 "description": [
-                    "In my 6 months project in Pest Share I have:",
                     [
-                        "Created the integration code to submit pest control requests from any web page.",
-                        "Moved part of the project to ReactJS and into a new way of doing software.",
-                        "Fixed bugs in the legacy code.",
-                        "Integrated the legacy code with the new ReactJS code.",
-                        "Solved various DB issues in the legacy code.",
-                        "Solved the database synchronization between old and new tables."
-                    ],
-                    "I convinced the leaders to change the project tech stack from jQuery, as initially requested, to a ReactJS version, specifically Next. I also introduced Laravel for the API together with a backend team member, while keeping the legacy code in CodeIgniter working as needed.",
-                    "I built the Claim Management module, a way for customers to request a pest control service and for Pest Share operations to handle it, removing the previous manual process."
+                        "Persuaded leadership to move the new front end from jQuery to Next.js (React) and introduced Laravel for the API, while keeping the legacy CodeIgniter application running.",
+                        "Built the Claim Management module, replacing a manual process with a workflow for customers to request pest control service and for operations to handle it.",
+                        "Created an embeddable integration so pest control requests can be submitted from any web page.",
+                        "Synchronized data between legacy and new database tables and fixed long-standing database and legacy code issues."
+                    ]
                 ],
-                "techs": "Next, React, PHP, Laravel, CodeIgniter, Docker, MySQL Server (AWS RDS), AWS (S3 and EC2)."
+                "techs": "Next.js, React, PHP, Laravel, CodeIgniter, Docker, MySQL (AWS RDS), AWS (S3, EC2)"
             },
             {
-                "company": "Mahisoft - USA",
-                "position": "Senior Full Stack Developer",
+                "company": "Mahisoft - USA, remote",
+                "position": "Senior Full-Stack Developer",
                 "dates": {
                     "from": "2021-11",
                     "to": "2023-01"
                 },
                 "customer": {
-                    "title": "Startup Client",
+                    "title": "Startup client",
                     "content": "BidMyListing.com"
                 },
                 "description": [
                     [
-                        "Real Estate SaaS marketplace platform, built from the ground up as a founding engineer, with no existing codebase or established patterns to follow.",
-                        "Built frontend features in React, translating InVision designs into pixel accurate pages and components.",
-                        "Contributed to backend development using Node, with and without TypeScript, for API endpoints as needed.",
-                        "Improved maintainability by using TypeScript in the API.",
-                        "Participated in the full Scrum process, including daily standups, sprint planning, grooming, and retrospectives, estimating and discussing story points with the team."
+                        "Founding engineer on a real estate SaaS marketplace built from scratch, with no existing codebase or established patterns.",
+                        "Translated InVision designs into pixel-accurate React pages and components.",
+                        "Built Node API endpoints and introduced TypeScript in the API to improve maintainability.",
+                        "Took part in the full Scrum cycle: planning, grooming, estimation, daily standups, and retrospectives."
                     ]
                 ],
-                "techs": "Typescript, Node, React, Next, Docker"
+                "techs": "TypeScript, Node, React, Next.js, Docker"
             },
             {
-                "company": "Willdom - USA",
-                "position": "Senior Full Stack Developer",
+                "company": "Willdom - USA, remote",
+                "position": "Senior Full-Stack Developer",
                 "dates": {
                     "from": "2021-03",
                     "to": "2021-11"
                 },
                 "customer": {
                     "title": "Client",
-                    "content": "Lacure Villas, temporary rental agency for luxury villas"
+                    "content": "Lacure Villas (luxury villa rentals)"
                 },
                 "description": [
-                    "In my time working with Lacure Villas I have:",
                     [
-                        "Stabilized the unstable legacy system (Vue and old Laravel API), which put business continuity at risk, keeping the business running while leading the design and development of its successor.",
-                        "Built a calendar synchronization service across multiple external providers using PHP Laravel.",
-                        "Improved response times and reduced downtime of internal processes, adding support for online payments.",
-                        "Managed integrations connecting external sources with the company's ERP and CRM (Zoho) simultaneously."
+                        "Stabilized an unstable legacy system (Vue and an outdated Laravel API) that put business continuity at risk, while leading the design and development of its successor.",
+                        "Built a Laravel calendar synchronization service across multiple external booking providers.",
+                        "Added online payments and improved response times, reducing downtime of internal processes.",
+                        "Integrated external sources with the company's ERP and Zoho CRM simultaneously."
                     ]
                 ],
-                "techs": "Node, Vue, PHP, PostgreSQL, MongoDB."
+                "techs": "Node, Vue, PHP, Laravel, PostgreSQL, MongoDB"
             },
             {
                 "company": "Wortise - Argentina / Uruguay",
@@ -290,15 +281,14 @@
                 },
                 "description": [
                     [
-                        "An ad industry company needed to scale to a massive sales and invoicing architecture while facing performance bottlenecks across core systems.",
-                        "Identified and fixed bottlenecks across the AdServer core and internal business support software to support massive scale.",
-                        "Improved the sales and invoicing architecture performance, enabling the company to handle massive scale reliably.",
-                        "Contributed to innovative and disruptive projects leveraging Big Data for future Ad industry approaches."
+                        "Found and fixed bottlenecks across the AdServer core and internal business systems so the ad-tech company could operate at massive scale.",
+                        "Re-engineered the sales and invoicing architecture for performance and reliability at high volume.",
+                        "Contributed to Big Data initiatives for next-generation advertising products."
                     ]
                 ],
                 "techs": {
-                    "Techs": "Node, Vue, PHP",
-                    "Databases": "MongoDB, MySQL, PostgreSQL, ElasticSearch, BigQuery."
+                    "techs": "Node, Vue, PHP",
+                    "Databases": "MongoDB, MySQL, PostgreSQL, Elasticsearch, BigQuery"
                 }
             },
             {
@@ -310,55 +300,34 @@
                 },
                 "description": [
                     [
-                        "The Latin American market lacked a dedicated temporary accommodation rental platform, and existing payment processors limited control over the payment flow.",
-                        "Built aluGuest from the ground up as a greenfield platform, integrating Braintree and PayPal for credit card processing.",
-                        "Designed and built aluPays, a proprietary credit card processing solution with its own API, reducing dependency on third party processors.",
-                        "Led a team of designers and developers while overseeing operations and managing budgets.",
-                        "Delivered a fully functioning platform with its own payment infrastructure, giving the company greater control and flexibility over transactions."
+                        "Built a greenfield temporary accommodation rental platform for the Latin American market, integrating Braintree and PayPal.",
+                        "Designed aluPays, a proprietary credit card processing solution with its own API, reducing dependency on third-party processors.",
+                        "Led a team of designers and developers while overseeing operations and managing budgets."
                     ]
                 ],
-                "techs": "PHP, Laravel, CodeIgniter, CakePHP, jQuery, Javascript, MariaDB, MongoDB, ReactJS 1"
+                "techs": "PHP, Laravel, CodeIgniter, CakePHP, JavaScript, jQuery, early React, MariaDB, MongoDB"
             }
         ],
         "oldjobs": [
             {
-                "company": "Movistar",
+                "company": "Movistar (Telefónica Argentina)",
                 "position": "Functional Analyst",
                 "dates": {
                     "from": "2010-12",
                     "to": "2012-04"
                 },
                 "description": [
-                    "Client self management applications needed a clear link between business analysts, the software factory, and multiple technical areas in order to deliver aligned solutions.",
-                    "I acted as functional analyst and project manager, coordinating between business analysts, development teams, Production Management, Information Security, and Application Architecture.",
-                    "I managed environment setup for new applications supporting self management platforms for both individuals and companies, including movistar.com.ar, tiendamovistar.com.ar, and portal empresas.movistar.com.ar, among others.",
-                    "The role let me grow professionally by developing more formal ways of working and procedures."
-                ]
-            },
-            {
-                "company": "RealidadIT.com",
-                "position": "Author and Cofounder",
-                "dates": {
-                    "from": "2009-10",
-                    "to": "2013-09"
-                },
-                "description": [
-                    "The Argentine tech audience needed accessible, timely coverage of IT news, both locally and globally.",
-                    "I researched and wrote articles covering IT news and trends in Argentina and around the world, building a consistent publishing habit and growing the site's coverage and reach through regular contributions."
+                    "Coordinated business analysts, the software factory, production, information security, and architecture teams for self-service platforms (movistar.com.ar, tiendamovistar.com.ar, enterprise portal)."
                 ]
             },
             {
                 "company": "Striggy.com",
-                "position": "Founder and developer",
+                "position": "Founder and Developer",
                 "dates": {
                     "from": "2006-03",
                     "to": "2010-12"
                 },
-                "description": [
-                    "The business needed a business plan and a functional website built from scratch to support product advertisement and market entry.",
-                    "I designed and developed the business plan alongside the site's design and development, delivering a functional site that launched the business's online presence and advertising capability.",
-                    "demo: https://www.matiasperrone.com/striggy"
-                ],
+                "description": [],
                 "techs": "PHP 5.x, Javascript. jQuery, MySQL."
             },
             {
@@ -369,26 +338,18 @@
                     "to": "2006-05"
                 },
                 "description": [
-                    "November 2004 to March 2005:",
-                    "Spain's VoIP and fixed telephony service needed a commercial management and invoicing system, while Call Center operations lacked integration between HR and staff supervision. I analyzed, designed, and developed the commercial management and invoicing system for the VoIP and fixed telephony service in Spain.",
-                    "Before moving to Plus Mobile, I conducted requirements gathering for a system integrating HR with Call Center supervision, covering hiring tracking, task compliance, and building access.",
-                    "",
-                    "April 2005 to May 2006:",
-                    "Given a horizontal growth within the group, I transitioned to Plus Mobile Communications, supervising developers and designers while analyzing and designing systems supporting SMS and mobile content services across Argentina and Latin America.",
-                    "I delivered functional business support systems for both telephony billing and mobile content services, improving operational tracking and cross team coordination."
+                    "Designed VoIP and fixed telephony billing for Spain and SMS and mobile content systems for Latin America; supervised developers and designers."
                 ],
                 "techs": "PHP 4, PHP 5, Javascript, ASP 3, jQuery, SQL Server, MySQL."
             },
             {
-                "company": "IBM",
+                "company": "IBM (Telefónica de Argentina project)",
                 "position": "Semi-Senior Programmer Analyst",
                 "dates": {
                     "from": "2004-06",
                     "to": "2004-11"
                 },
-                "description": [
-                    "As part of an IBM led project for Telefonica de Argentina, the Commercial and Technical Management system contained wrong data, risking inaccurate reporting and decision making. I detected the data inconsistencies and implemented the corrections needed to fix them, improving data accuracy and reducing reporting errors."
-                ],
+                "description": [],
                 "techs": "Visual Basic 6, SQL Server, LocalDB."
             },
             {
@@ -398,9 +359,7 @@
                     "from": "2004-03",
                     "to": "2004-05"
                 },
-                "description": [
-                    "The company's commercialized systems needed new features to stay competitive and meet evolving client requirements. I developed and implemented new features across several of these systems, delivering enhancements that expanded product capabilities for the company's client base."
-                ],
+                "description": [],
                 "techs": "Visual Basic 6, SQL Server, LocalDB."
             },
             {
@@ -411,50 +370,31 @@
                     "to": "2003-11"
                 },
                 "description": [
-                    "This was my first role as a Systems Analyst. The company, a multinational dedicated to funeral services and private cemeteries, faced corrupt databases and change resistant staff while needing a redesigned ERP system across several management modules.",
-                    "I analyzed the existing operations and designed a new system covering multiple ERP management modules, solved the corrupt database issues to restore data integrity, and managed the organizational change needed to help resistant staff embrace the new system and ways of working."
+                    "Redesigned a multi-module ERP and recovered corrupt databases."
                 ],
                 "techs": "Visual Basic 6, SQL Server, Microsoft Access."
             },
             {
-                "company": "Freelance",
-                "position": "Developer",
-                "dates": {
-                    "from": "2001-08",
-                    "to": "2003-11"
-                },
-                "description": [
-                    "Clients needed custom systems along with ongoing technical support and guidance to keep their operations running smoothly. I developed several systems tailored to each client's needs and provided technical support and advising, delivering reliable systems and consistent support that strengthened client relationships and trust."
-                ],
-                "techs": "Visual Basic 6, SQL Server, Microsoft Access."
-            },
-            {
-                "company": "Telectronica",
-                "position": "Software Developer",
+                "company": "Telectronica and DayCom (Offnet)",
+                "position": "Developer and Systems Support",
                 "dates": {
                     "from": "2000-12",
                     "to": "2001-03"
                 },
                 "description": [
-                    "This Argentine company, with branches in Uruguay and Brazil, needed customized data collection systems for handheld devices like Palm Pilot to support operations across the three countries.",
-                    "I developed customized systems for collecting data on Palm Pilot devices, aligned with the company's equipment supply business, delivering functional data collection tools that supported operations across multiple countries."
+                    "Reduced monitoring time for 40+ servers over dial-up to under 5 minutes."
                 ],
-                "techs": "Visual Basic 6, SQL Server, Microsoft Access."
-            },
-            {
-                "company": "DayCom",
-                "position": "System Support and Developer",
-                "dates": {
-                    "from": "2000-12",
-                    "to": "2001-03"
-                },
-                "description": [
-                    "This subsidiary of Offnet S.p.A. from Italy, later renamed Offnet Argentina S.A., was dedicated to telecommunications business, with the maintenance of Telecom's 112 and 114 services as its main project. Monitoring over 40 servers took too long on dial up connections, and the team faced high resource demand across support and internal tooling.",
-                    "I developed a client/server solution that reduced monitoring time for 40+ servers to under 5 minutes over dial up, significantly improving monitoring efficiency for the critical maintenance of these services.",
-                    "I was hired as a programmer, but due to high resource demand I transitioned to the Technical Support department, while continuing to build internal systems for maintenance and administration on UNIX (IVR) and Windows NT 4 servers, and learned to install an IVR system from the ground up."
-                ],
-                "techs": "ANSI C, Bash scripting, Unix Administration."
+                "techs": "Visual Basic 6, SQL Server, Microsoft Access, ANSI C, Bash scripting, Unix Administration."
             }
+        ],
+        "projects": [
+            "[b]Laravel Cloudflare Turnstile[/b] (open-source package): contributed a response validation fix released upstream in v3.0.4 (PR #70).",
+            "[b]resume.matiasperrone.com:[/b] bilingual (English/Spanish) resume and booking site built with Next.js and Bun, with PDF downloads, SEO metadata, and an availability calendar; deployed with Nginx, PM2, and Laravel Forge.",
+            "[b]php-doc:[/b] dependency-free, three-pane browser viewer for the full PHP Manual (11,794 pages) with contents, index, and search, plus a PHP generator for its data.",
+            "[b]horarios-trenes:[/b] offline-first PWA for Buenos Aires commuter train schedules, with geolocation-based nearest station, favorites, and a Python tool that extracts timetables from the official PDF.",
+            "[b]time-zone-comparizon:[/b] installable PWA that converts Argentina time to US time zones with automatic daylight saving handling via Intl.DateTimeFormat.",
+            "[b]iCalEasyReader:[/b] PHP iCalendar parser that handles Google, Microsoft, and Airbnb feeds, including non-standard tokens.",
+            "[b]Earlier libraries:[/b] jReportTable (data-agnostic jQuery table plugin with paging, filtering, and Ajax loading), BitPagos PHP SDK (REST client for a crypto payments gateway), and a TinyMCE Image Manager for CodeIgniter."
         ],
         "translation": {
             "mobile": "Phone",
@@ -470,14 +410,12 @@
         "language": "Español",
         "name": "Matias Perrone",
         "summary": [
-            "[b]Desarrollador Full Stack experimentado, Arquitecto de Soluciones Escalables[/b]",
-            "Con más de [b]20 años[/b] de experiencia en desarrollo de software, he construido y liderado aplicaciones web innovadoras en múltiples industrias, incluyendo [b]SaaS, e commerce, bienes raíces, telecomunicaciones y alquiler temporal de alojamientos[/b]. Mi experiencia abarca [b]desarrollo frontend y backend[/b], arquitectura de software y roles de liderazgo como líder de equipo, project manager y fundador.",
-            "Me especializo en [b]PHP, Node, React, Next, Vue, Nuxt[/b], y gestión de bases de datos con [b]MySQL, PostgreSQL, MongoDB, MariaDB, SQL Server y Oracle[/b]. También tengo [b]amplia experiencia[/b] en computación en la nube ([b]AWS, Docker[/b]) y escalabilidad de sistemas.",
-            "Con un [b]título universitario en Análisis de Sistemas[/b], destaco en [b]entornos de ritmo acelerado[/b], resolviendo desafíos técnicos complejos, optimizando el rendimiento y guiando equipos para entregar soluciones de alto impacto."
+            "Ingeniero full-stack senior con [b]más de 20 años[/b] de experiencia diseñando, construyendo y modernizando plataformas web para empresas de Estados Unidos, Latinoamérica, Medio Oriente y Europa. Combino la entrega práctica en [b]React, Next, Vue, Node y PHP/Laravel[/b] con arquitectura, liderazgo técnico y experiencia como fundador.",
+            "Mis mejores resultados vienen de situaciones difíciles y de alto valor: sistemas legacy que no se pueden reescribir de una sola vez, productos greenfield que tienen que llegar rápido al mercado y plataformas con problemas de rendimiento o escala. Reduje el tiempo hasta la interacción de una tienda Shopify de [b]16 s a 0,8 s[/b], hice ingeniería inversa y documenté [b]más de 1.200 endpoints de API sin documentar[/b] con OpenAPI, y construí desde cero plataformas SaaS multi-tenant, infraestructura de pagos y servicios de sincronización de calendarios."
         ],
-        "title": "Desarrollador Senior Frontend y Backend | Node, PHP, Javascript, Vue & React",
+        "title": "Ingeniero Full-Stack Senior y Arquitecto de Software | React, Next, Vue, Node, PHP/Laravel | Fractional CTO",
         "ogtitle": "Currículum de Matias Perrone",
-        "keywords": "Matias Perrone, resume, CV, portfolio, web developer, software engineer, frontend developer, backend developer, Node, PHP, JavaScript, Vue, React",
+        "keywords": "Matias Perrone, CV, currículum, Ingeniero Full-Stack Senior, Desarrollador Full Stack, Arquitecto de Software, Fractional CTO, Tech Lead, Frontend, Backend, React, Next.js, Vue, Nuxt, Node.js, TypeScript, PHP, Laravel, Modernización de sistemas legacy, SaaS, Multi-tenant",
         "education": [
             {
                 "institution": "UTN - Universidad Tecnológica Nacional",
@@ -576,88 +514,91 @@
                 "logo": "oracle.svg"
             }
         ],
+        "skills": [
+            "[b]Front-end:[/b] React, Next.js, Gatsby, Vue 2 y 3, Nuxt, TypeScript, JavaScript (ES2015+), HTML5, CSS/SCSS, Bootstrap, Tailwind CSS, Shopify (Liquid), PWAs y service workers",
+            "[b]Back-end:[/b] PHP 5 a 8, Laravel (5.x, 8.x a 12.x), CodeIgniter, Yii, Node.js, Bun, Python, Django, APIs REST, mensajería asincrónica entre servicios",
+            "[b]Datos:[/b] MySQL, MariaDB, PostgreSQL, SQL Server, Oracle, MongoDB, Elasticsearch, BigQuery",
+            "[b]Cloud y DevOps:[/b] AWS (EC2, S3, RDS), Azure (SQL, MaxScale), Docker, Nginx, Laravel Forge, PM2, Netlify, GitHub Pages",
+            "[b]Arquitectura y calidad:[/b] modernización de sistemas legacy (patrón strangler), microservicios, SaaS multi-tenant, OpenAPI/Swagger, OpenTelemetry, análisis de rendimiento, integraciones de pago (Braintree, PayPal, pasarela propia)",
+            "[b]Forma de trabajo:[/b] Scrum, relevamiento de requerimientos, estimación y presupuestos, negociación con clientes, mentoría, desarrollo asistido por IA (Claude Code)"
+        ],
         "languages": {
             "Español": "nativo",
             "Inglés": "fluido",
-            "Italiano": "inicial"
+            "Italiano": "básico"
         },
         "websites": {
             "LinkedIn": "https://www.linkedin.com/in/matiasperrone/",
             "GitHub": "https://www.github.com/matiasperrone/",
-            "GitHub 2": "https://www.github.com/matiasperrone-exo/",
             "CV": "https://resume.matiasperrone.com/"
         },
         "jobs": [
             {
-                "company": "Contratista / Freelancer - Argentina, USA, México y otros",
-                "position": "Desarrollador Full Stack Senior",
+                "company": "Consultor independiente - USA, México, Argentina y otros",
+                "position": "Desarrollador Full-Stack Senior",
                 "dates": {
                     "from": "2007-05",
                     "to": null
                 },
                 "description": [
-                    "Los clientes necesitaban un alcance de proyecto claro, presupuestos realistas e hitos definidos antes de comenzar el trabajo técnico, muchas veces con requerimientos cambiantes.",
-                    "Recopilo requerimientos personalizados directamente con cada cliente, estimo el alcance del proyecto y negocio presupuestos, cronogramas de pago y entregables para cada hito.",
-                    "Una vez aprobado el presupuesto, realizo un análisis técnico y funcional más profundo, ajustando el alcance junto al cliente antes de comenzar el diseño.",
-                    "Entrego entornos web y servicios web adaptados a las necesidades de cada cliente, alineando el diseño técnico con los objetivos del negocio, lo que reduce desalineaciones de alcance y retrabajo al anticipar el análisis y la negociación antes de empezar el desarrollo.",
-                    "[b]Algunos de los principales clientes:[/b]",
+                    "Práctica independiente continua, en paralelo con los puestos de tiempo completo y por contrato que figuran abajo.",
                     [
-                        "Welcome2BA.com: Desarrollo de la plataforma desde cero, Slack, sincronización de calendarios, pagos en línea, gestión de agencias. PHP CodeIgniter y jQuery personalizados, luego Nuxt/Vue y PHP/Laravel.",
-                        "BairesApartments.com: Fusionado con welcome2ba.com, migración del sistema hacia la plataforma Welcome2BA.",
-                        "Fanyion.com: Startup, plataforma SaaS multi tenant creada desde cero, API PHP Laravel y UI frontend en Next."
+                        "[b]Fanyion.com:[/b] construí desde cero una plataforma SaaS multi-tenant con una API en Laravel y un front end en Next.js.",
+                        "[b]Welcome2BA.com:[/b] construí la plataforma desde cero (integración con Slack, sincronización de calendarios, pagos en línea, gestión de agencias) y la evolucioné de CodeIgniter y jQuery a Nuxt/Vue y Laravel.",
+                        "[b]BairesApartments.com:[/b] migré el sistema a la plataforma de Welcome2BA después de la fusión de las dos empresas.",
+                        "Llevo los proyectos de punta a punta: relevamiento de requerimientos, estimación del alcance, negociación de presupuesto e hitos, análisis técnico y funcional, entrega y soporte.",
+                        "Hago el análisis y la negociación antes del desarrollo, lo que reduce los desajustes de alcance y el retrabajo."
                     ]
                 ],
                 "techs": {
-                    "Techs": "Typescript, React, Next, Vue, PHP, Node, Laravel, Docker",
-                    "Databases": "PostgreSQL, MongoDB, MySQL, Oracle, SQL Server."
+                    "Techs": "TypeScript, React, Next.js, Vue, Nuxt, PHP, Laravel, Node, Docker",
+                    "Databases": "PostgreSQL, MySQL, MongoDB, SQL Server, Oracle"
                 }
             },
             {
-                "company": "Exomindset - USA",
-                "position": "Desarrollador Full Stack Senior",
+                "company": "Exomindset - USA, remoto",
+                "position": "Desarrollador Full-Stack Senior",
                 "dates": {
                     "from": "2025-08",
                     "to": "2026-06"
                 },
                 "customer": {
-                    "title": "Clientes:",
+                    "title": "Clientes",
                     "content": "OpenInfra Foundation (OpenStack) y FNTech"
                 },
                 "description": [
-                    "Migración de proyectos de código abierto y de código privado:",
                     [
-                        "Migré páginas legacy de SilverStripe (PHP) a Gatsby (ReactJS), mejorando el rendimiento y la mantenibilidad mediante una arquitectura JAMstack desacoplada.",
-                        "Integré Decap CMS (anteriormente Netlify CMS) para conservar un flujo de edición de contenido familiar luego de la migración.",
-                        "Construí micrositios independientes con Gatsby para dar soporte a iniciativas puntuales sin agregar peso al código base principal.",
-                        "Realicé ingeniería inversa y documenté más de 1200 endpoints de API sin documentar en servicios de Laravel (PHP) y Django (Python).",
-                        "Implementé especificaciones OpenAPI (anteriormente Swagger) para ambas APIs, creando una fuente única de verdad que redujo el tiempo de onboarding de desarrolladores y eliminó las dudas de integración.",
-                        "Implementé Open Telemetry en las APIs de Laravel (PHP).",
-                        "Implementé Open Telemetry en las APIs de Django (Python)."
+                        "Migré páginas legacy de SilverStripe (PHP) a Gatsby (React) sobre una arquitectura JAMstack desacoplada, mejorando el rendimiento y la mantenibilidad de proyectos open-source y privados.",
+                        "Integré Decap CMS (antes Netlify CMS) para que los editores de contenido mantuvieran un flujo de trabajo conocido después de la migración.",
+                        "Construí micrositios independientes con Gatsby para iniciativas puntuales sin sumar peso al código base principal.",
+                        "Hice ingeniería inversa y documenté [b]más de 1.200 endpoints sin documentar[/b] en servicios de Laravel (PHP) y Django (Python).",
+                        "Escribí las especificaciones OpenAPI de ambas APIs, creando una única fuente de verdad que acortó el onboarding de desarrolladores y eliminó las dudas de integración.",
+                        "Instrumenté las APIs de Laravel y Django con OpenTelemetry para tener observabilidad de punta a punta."
                     ]
                 ],
-                "techs": "React, Gatsby, PHP, Laravel, Node, Docker, Decap CMS, Python, Django, OpenAPI, Open Telemetry"
+                "techs": "React, Gatsby, PHP, Laravel, Python, Django, Node, Docker, Decap CMS, OpenAPI, OpenTelemetry"
             },
             {
-                "company": "Command Link - USA",
-                "position": "Desarrollador Full Stack Senior",
+                "company": "Command Link - USA, remoto",
+                "position": "Desarrollador Full-Stack Senior",
                 "dates": {
                     "from": "2024-05",
                     "to": "2025-05"
                 },
                 "description": [
                     [
-                        "Plataforma SaaS multi tenant para gestión y monitoreo de redes, con una arquitectura compleja y varios microservicios.",
-                        "Modernicé la plataforma legacy incorporando aplicaciones React, mejorando el rendimiento sin necesidad de una reescritura completa.",
-                        "Construí la capa de integración que conecta las aplicaciones React y legacy para que funcionen en conjunto sin fricciones.",
-                        "Diseñé y desarrollé APIs que habilitan comunicación asíncrona entre los sistemas de la empresa, reduciendo el acoplamiento y mejorando la resiliencia.",
-                        "Armé desde cero un nuevo repositorio de desarrollo en React y varios repositorios de APIs en PHP Laravel, estandarizando la configuración de proyectos y acelerando el desarrollo futuro."
+                        "Trabajé en una plataforma SaaS multi-tenant de gestión y monitoreo de redes, construida sobre una arquitectura de microservicios compleja.",
+                        "Modernicé la aplicación legacy integrando aplicaciones React dentro de ella, mejorando el rendimiento sin reescribirla por completo.",
+                        "Construí la capa de integración que permite que las aplicaciones React y la aplicación legacy funcionen juntas sin fricciones.",
+                        "Diseñé y desarrollé APIs para la comunicación asincrónica entre los sistemas de la empresa, reduciendo el acoplamiento y mejorando la resiliencia.",
+                        "Armé la base de un nuevo repositorio de React y de varios repositorios de APIs en Laravel, estandarizando la configuración de los proyectos y acelerando el desarrollo futuro."
                     ]
                 ],
-                "techs": "Typescript, React, PHP 8.X, Yii, Laravel, Docker, MySQL Server (Azure Max Scale), MS SQL Server (Azure)."
+                "techs": "TypeScript, React, PHP 8, Yii, Laravel, Docker, MySQL (Azure MaxScale), SQL Server (Azure)"
             },
             {
                 "company": "Globant - Argentina",
-                "position": "Desarrollador Senior Web UI",
+                "position": "Desarrollador Web UI Senior",
                 "dates": {
                     "from": "2024-01",
                     "to": "2024-05"
@@ -667,82 +608,72 @@
                     "content": "Kayanee.com"
                 },
                 "description": [
-                    "Proyecto [b]Shopify[/b]:",
                     [
-                        "Mejora de rendimiento [b]de 16s a 0.8s de tiempo de carga[/b] hasta la interacción del usuario.",
-                        "Cambio del código Javascript para mejorar el rendimiento y evitar tiempos de bloqueo.",
-                        "Carga del video de la página principal [b]de 24s a <1s[/b] usando técnicas avanzadas de streaming.",
-                        "Detección de cuellos de botella en el código para optimizar.",
-                        "Ponente principal en un seminario de rendimiento para desarrolladores junior."
+                        "Reduje el tiempo hasta la interacción del usuario de la tienda Shopify de [b]16 s a 0,8 s[/b], analizando y eliminando cuellos de botella de JavaScript y bloqueos del hilo principal.",
+                        "Reduje el tiempo de carga del video de la página de inicio de [b]24 s a menos de 1 s[/b] con técnicas avanzadas de streaming de video.",
+                        "Di un seminario de rendimiento para desarrolladores junior como orador principal."
                     ]
                 ],
-                "techs": "Shopify, Liquid, Vanilla Javascript, HTML, jQuery, CSS."
+                "techs": "Shopify, Liquid, JavaScript, jQuery, HTML, CSS"
             },
             {
-                "company": "Pest Share - USA",
-                "position": "Desarrollador Full Stack Senior",
+                "company": "Pest Share - USA, remoto",
+                "position": "Desarrollador Full-Stack Senior",
                 "dates": {
                     "from": "2023-03",
                     "to": "2023-09"
                 },
                 "description": [
-                    "En mi proyecto de 6 meses en Pest Share:",
                     [
-                        "Creé el código de integración para enviar solicitudes de control de plagas desde cualquier página web.",
-                        "Moví parte del proyecto a React, adoptando una nueva forma de desarrollar software.",
-                        "Corregí errores en el código legacy.",
-                        "Integré el código legacy con el nuevo código en ReactJS.",
-                        "Resolví varios problemas de base de datos en el código legacy.",
-                        "Resolví la sincronización de la base de datos entre las tablas antiguas y las nuevas."
-                    ],
-                    "Convencí a los líderes de cambiar el stack tecnológico del proyecto, que originalmente se pedía en jQuery, hacia una versión en React, específicamente Next. También introduje Laravel para la API junto a un integrante del equipo de backend, manteniendo al mismo tiempo el código legacy en CodeIgniter funcionando según se necesitaba.",
-                    "Construí el módulo de Gestión de Reclamos, una forma para que los clientes soliciten un servicio de control de plagas y para que el equipo de operaciones de Pest Share lo gestione, eliminando el proceso manual anterior."
+                        "Convencí a la dirección de pasar el nuevo front end de jQuery a Next.js (React) e introduje Laravel para la API, manteniendo en funcionamiento la aplicación legacy en CodeIgniter.",
+                        "Construí el módulo de gestión de reclamos, que reemplazó un proceso manual por un flujo para que los clientes pidan el servicio de control de plagas y operaciones lo gestione.",
+                        "Creé una integración embebible para que las solicitudes de control de plagas se puedan enviar desde cualquier página web.",
+                        "Sincronicé los datos entre las tablas legacy y las nuevas, y resolví problemas de base de datos y de código legacy que venían de larga data."
+                    ]
                 ],
-                "techs": "Next, React, PHP, Laravel, CodeIgniter, Docker, MySQL Server (AWS RDS), AWS (S3 y EC2)."
+                "techs": "Next.js, React, PHP, Laravel, CodeIgniter, Docker, MySQL (AWS RDS), AWS (S3, EC2)"
             },
             {
-                "company": "Mahisoft - USA",
-                "position": "Desarrollador Full Stack Senior",
+                "company": "Mahisoft - USA, remoto",
+                "position": "Desarrollador Full-Stack Senior",
                 "dates": {
                     "from": "2021-11",
                     "to": "2023-01"
                 },
                 "customer": {
-                    "title": "Cliente Startup",
+                    "title": "Cliente startup",
                     "content": "BidMyListing.com"
                 },
                 "description": [
                     [
-                        "Plataforma SaaS de bienes raíces tipo marketplace, construida desde cero como ingeniero fundador, sin código base ni patrones establecidos previos.",
-                        "Construí funcionalidades de frontend en React, traduciendo diseños de InVision en páginas y componentes con precisión pixel perfect.",
-                        "Contribuí al desarrollo de backend usando Node, con y sin TypeScript, para los endpoints de la API según se necesitaba.",
-                        "Mejoré la mantenibilidad usando TypeScript en la API.",
-                        "Participé en el proceso completo de Scrum, incluyendo daily standups, sprint planning, grooming y retrospectivas, estimando y discutiendo story points junto al equipo."
+                        "Ingeniero fundador de un marketplace SaaS inmobiliario construido desde cero, sin código base ni patrones establecidos.",
+                        "Convertí diseños de InVision en páginas y componentes React fieles al píxel.",
+                        "Construí endpoints de la API en Node e introduje TypeScript en la API para mejorar la mantenibilidad.",
+                        "Participé en el ciclo completo de Scrum: planificación, grooming, estimación, dailies y retrospectivas."
                     ]
                 ],
-                "techs": "Typescript, Node, React, Next, Docker"
+                "techs": "TypeScript, Node, React, Next.js, Docker"
             },
             {
-                "company": "Willdom - USA",
-                "position": "Desarrollador Full Stack Senior",
+                "company": "Willdom - USA, remoto",
+                "position": "Desarrollador Full-Stack Senior",
                 "dates": {
                     "from": "2021-03",
                     "to": "2021-11"
                 },
                 "customer": {
                     "title": "Cliente",
-                    "content": "Lacure Villas, agencia de alquiler temporal de villas de lujo"
+                    "content": "Lacure Villas (alquiler de villas de lujo)"
                 },
                 "description": [
-                    "En mi tiempo trabajando con Lacure Villas:",
                     [
-                        "Estabilicé el sistema legacy inestable (Vue y Laravel antiguo), que ponía en riesgo la continuidad del negocio, manteniendo la operación en funcionamiento mientras lideraba el diseño y desarrollo de su sucesor.",
-                        "Construí un servicio de sincronización de calendarios entre múltiples proveedores externos usando PHP Laravel.",
-                        "Mejoré los tiempos de respuesta y reduje el tiempo de inactividad de los procesos internos, sumando soporte para pagos en línea.",
-                        "Gestioné integraciones que conectaban fuentes externas con el ERP y el CRM (Zoho) de la empresa simultáneamente."
+                        "Estabilicé un sistema legacy inestable (Vue y una API de Laravel desactualizada) que ponía en riesgo la continuidad del negocio, mientras lideraba el diseño y desarrollo de su reemplazo.",
+                        "Construí en Laravel un servicio de sincronización de calendarios con varios proveedores de reservas externos.",
+                        "Agregué pagos en línea y mejoré los tiempos de respuesta, reduciendo las caídas de los procesos internos.",
+                        "Integré fuentes externas con el ERP de la empresa y con Zoho CRM en simultáneo."
                     ]
                 ],
-                "techs": "Node, Vue, PHP, PostgreSQL, MongoDB."
+                "techs": "Node, Vue, PHP, Laravel, PostgreSQL, MongoDB"
             },
             {
                 "company": "Wortise - Argentina / Uruguay",
@@ -753,15 +684,14 @@
                 },
                 "description": [
                     [
-                        "Una empresa de la industria publicitaria necesitaba escalar hacia una arquitectura masiva de ventas y facturación mientras enfrentaba cuellos de botella de rendimiento en sus sistemas core.",
-                        "Identifiqué y resolví cuellos de botella en el core del AdServer y en el software interno de soporte al negocio para sostener esa escala masiva.",
-                        "Mejoré el rendimiento de la arquitectura de ventas y facturación, permitiendo que la empresa manejara escala masiva de forma confiable.",
-                        "Contribuí a proyectos innovadores y disruptivos aprovechando Big Data para los enfoques futuros de la industria publicitaria."
+                        "Encontré y resolví cuellos de botella en el núcleo del AdServer y en los sistemas internos para que la empresa de ad-tech pudiera operar a escala masiva.",
+                        "Rediseñé la arquitectura de ventas y facturación para lograr rendimiento y confiabilidad con grandes volúmenes.",
+                        "Participé en iniciativas de Big Data para productos publicitarios de nueva generación."
                     ]
                 ],
                 "techs": {
                     "Techs": "Node, Vue, PHP",
-                    "Databases": "MongoDB, MySQL, PostgreSQL, ElasticSearch, BigQuery."
+                    "Databases": "MongoDB, MySQL, PostgreSQL, Elasticsearch, BigQuery"
                 }
             },
             {
@@ -773,70 +703,34 @@
                 },
                 "description": [
                     [
-                        "El mercado latinoamericano carecía de una plataforma dedicada al alquiler temporal de alojamientos, y los procesadores de pago existentes limitaban el control sobre el flujo de pagos.",
-                        "Construí aluGuest desde cero como una plataforma greenfield, integrando Braintree y PayPal para el procesamiento de tarjetas de crédito.",
-                        "Diseñé y construí aluPays, una solución propia de procesamiento de tarjetas de crédito con su propia API, reduciendo la dependencia de procesadores externos.",
-                        "Lideré un equipo de diseñadores y desarrolladores, además de supervisar las operaciones y gestionar los presupuestos.",
-                        "Entregué una plataforma completamente funcional con su propia infraestructura de pagos, dando a la empresa mayor control y flexibilidad sobre las transacciones."
+                        "Construí una plataforma greenfield de alquiler temporario de alojamientos para el mercado latinoamericano, integrando Braintree y PayPal.",
+                        "Diseñé aluPays, una solución propia de procesamiento de tarjetas de crédito con su propia API, que redujo la dependencia de procesadores externos.",
+                        "Lideré un equipo de diseñadores y desarrolladores, a la vez que supervisaba las operaciones y administraba presupuestos."
                     ]
                 ],
-                "techs": "PHP, Laravel, CodeIgniter, CakePHP, jQuery, Javascript, MariaDB, MongoDB, ReactJS 1"
+                "techs": "PHP, Laravel, CodeIgniter, CakePHP, JavaScript, jQuery, primeras versiones de React, MariaDB, MongoDB"
             }
         ],
         "oldjobs": [
             {
-                "company": "Movistar",
+                "company": "Movistar (Telefónica Argentina)",
                 "position": "Analista Funcional",
                 "dates": {
                     "from": "2010-12",
                     "to": "2012-04"
                 },
                 "description": [
-                    "Las aplicaciones de autogestión de clientes necesitaban un vínculo claro entre los analistas de negocio, la fábrica de software y las distintas áreas técnicas para entregar soluciones alineadas.",
-                    "Actué como analista funcional y project manager, coordinando entre analistas de negocio, equipos de desarrollo, Gestión de Producción, Seguridad de la Información y Arquitectura de Aplicaciones.",
-                    "Gestioné la configuración de entornos para nuevas aplicaciones que daban soporte a las plataformas de autogestión, tanto para particulares como para empresas, incluyendo movistar.com.ar, tiendamovistar.com.ar y portal empresas.movistar.com.ar, entre otras.",
-                    "El rol me permitió crecer profesionalmente encontrando formas de trabajo y procedimientos más formales."
-                ]
-            },
-            {
-                "company": "Global Innovation",
-                "position": "Desarrollador y fundador",
-                "dates": {
-                    "from": "2007-05",
-                    "to": "2010-12"
-                },
-                "description": [
-                    "Esta empresa es mi marca personal como desarrollador; he estado trabajando bajo ella desde 2007.",
-                    "En mi trato diario con los clientes, recopilo requerimientos personalizados, estimo el alcance del proyecto para el presupuesto comercial y negocio las fechas de pago y entregables para cada hito.",
-                    "Una vez aprobado el presupuesto, realizo un análisis más profundo, que luego se discute con el cliente, haciendo los ajustes necesarios antes del diseño técnico y funcional. En general, los proyectos se enfocaban en entornos web y servicios web según las distintas necesidades.",
-                    "Clientes: Terminales Río de la Plata (Operador Portuario), FunArg, ATM (Seguros), Plus Mobile Communications, Welcome2BA.com (Argentina, más de 1 año), Striggy.com, GringoReports.com (USA), Bulldog Solutions (USA, más de 2 años), Urge Interactive (USA), Datta Point (USA), entre otros."
-                ],
-                "techs": "PHP 5.x, Javascript. jQuery, Symfony, CodeIgniter, CakePHP, Zend, MongoDB, SQL Server, Oracle, MariaDB, MySQL."
-            },
-            {
-                "company": "RealidadIT.com",
-                "position": "Autor y Cofundador",
-                "dates": {
-                    "from": "2009-10",
-                    "to": "2013-09"
-                },
-                "description": [
-                    "La audiencia tech argentina necesitaba cobertura accesible y oportuna de noticias de IT, tanto locales como globales.",
-                    "Investigué y escribí artículos sobre noticias y tendencias de IT en Argentina y el resto del mundo, construyendo un hábito de publicación constante y haciendo crecer el alcance del sitio a través de contribuciones regulares."
+                    "Coordiné a los analistas de negocio, la fábrica de software y los equipos de producción, seguridad de la información y arquitectura para las plataformas de autogestión (movistar.com.ar, tiendamovistar.com.ar, portal de empresas)."
                 ]
             },
             {
                 "company": "Striggy.com",
-                "position": "Fundador y desarrollador",
+                "position": "Fundador y Desarrollador",
                 "dates": {
                     "from": "2006-03",
                     "to": "2010-12"
                 },
-                "description": [
-                    "El negocio necesitaba un plan de negocios y un sitio web funcional construido desde cero para dar soporte a la publicidad del producto y al ingreso al mercado.",
-                    "Diseñé y desarrollé el plan de negocios junto con el diseño y desarrollo del sitio, entregando un sitio funcional que lanzó la presencia en línea del negocio y su capacidad publicitaria.",
-                    "demo: https://www.matiasperrone.com/striggy"
-                ],
+                "description": [],
                 "techs": "PHP 5.x, Javascript. jQuery, MySQL."
             },
             {
@@ -847,26 +741,18 @@
                     "to": "2006-05"
                 },
                 "description": [
-                    "Noviembre de 2004 a marzo de 2005:",
-                    "El servicio de VoIP y telefonía fija de España necesitaba un sistema de gestión comercial y facturación, mientras que las operaciones del Call Center carecían de integración entre RRHH y la supervisión de personal. Analicé, diseñé y desarrollé el sistema de gestión comercial y facturación para el servicio de VoIP y telefonía fija en España.",
-                    "Antes de pasar a Plus Mobile, relevé los requerimientos para un sistema que integraba RRHH con la supervisión del Call Center, cubriendo seguimiento de contrataciones, cumplimiento de tareas y acceso al edificio.",
-                    "",
-                    "Abril de 2005 a mayo de 2006:",
-                    "Dado un crecimiento horizontal dentro del grupo, pasé a Plus Mobile Communications, supervisando a desarrolladores y diseñadores mientras analizaba y diseñaba sistemas que daban soporte a los servicios de SMS y contenido móvil en Argentina y Latinoamérica.",
-                    "Entregué sistemas de soporte de negocio funcionales tanto para la facturación de telefonía como para los servicios de contenido móvil, mejorando el seguimiento operativo y la coordinación entre equipos."
+                    "Diseñé la facturación de telefonía VoIP y fija para España y sistemas de SMS y contenidos móviles para Latinoamérica; supervisé a desarrolladores y diseñadores."
                 ],
                 "techs": "PHP 4, PHP 5, Javascript, ASP 3, jQuery, SQL Server, MySQL."
             },
             {
-                "company": "IBM",
+                "company": "IBM (proyecto Telefónica de Argentina)",
                 "position": "Analista Programador Semi-Senior",
                 "dates": {
                     "from": "2004-06",
                     "to": "2004-11"
                 },
-                "description": [
-                    "Como parte de un proyecto liderado por IBM para Telefónica de Argentina, el sistema de Gestión Comercial y Técnica contenía datos incorrectos, lo que ponía en riesgo la precisión de los reportes y la toma de decisiones. Detecté las inconsistencias de datos e implementé las correcciones necesarias, mejorando la precisión de los datos y reduciendo los errores de reporte."
-                ],
+                "description": [],
                 "techs": "Visual Basic 6, SQL Server, LocalDB."
             },
             {
@@ -876,9 +762,7 @@
                     "from": "2004-03",
                     "to": "2004-05"
                 },
-                "description": [
-                    "Los sistemas comercializados por la empresa necesitaban nuevas funcionalidades para mantenerse competitivos y responder a requerimientos cambiantes de los clientes. Desarrollé e implementé nuevas funcionalidades en varios de estos sistemas, entregando mejoras que ampliaron las capacidades del producto para la base de clientes de la empresa."
-                ],
+                "description": [],
                 "techs": "Visual Basic 6, SQL Server, LocalDB."
             },
             {
@@ -889,50 +773,31 @@
                     "to": "2003-11"
                 },
                 "description": [
-                    "Este fue mi primer rol como Analista de Sistemas. La empresa, una multinacional dedicada a servicios funerarios y cementerios privados, enfrentaba bases de datos corruptas y personal resistente al cambio, mientras necesitaba un ERP rediseñado que cubriera varios módulos de gestión.",
-                    "Analicé las operaciones existentes y diseñé un nuevo sistema que cubría múltiples módulos de gestión del ERP, resolví los problemas de bases de datos corruptas para restaurar la integridad de los datos, y gestioné el cambio organizacional necesario para que el personal resistente adoptara el nuevo sistema y las nuevas formas de trabajo."
+                    "Rediseñé un ERP de varios módulos y recuperé bases de datos corruptas."
                 ],
                 "techs": "Visual Basic 6, SQL Server, Microsoft Access."
             },
             {
-                "company": "Freelance",
-                "position": "Desarrollador",
-                "dates": {
-                    "from": "2001-08",
-                    "to": "2003-11"
-                },
-                "description": [
-                    "Los clientes necesitaban sistemas a medida junto con soporte técnico y asesoramiento continuo para mantener sus operaciones funcionando sin problemas. Desarrollé varios sistemas adaptados a las necesidades de cada cliente y ofrecí soporte técnico y asesoramiento, entregando sistemas confiables y un soporte constante que fortaleció la relación y la confianza con los clientes."
-                ],
-                "techs": "Visual Basic 6, SQL Server, Microsoft Access."
-            },
-            {
-                "company": "Telectronica",
-                "position": "Desarrollador de Software",
+                "company": "Telectronica y DayCom (Offnet)",
+                "position": "Desarrollador y Soporte de Sistemas",
                 "dates": {
                     "from": "2000-12",
                     "to": "2001-03"
                 },
                 "description": [
-                    "Esta empresa argentina, con sucursales en Uruguay y Brasil, necesitaba sistemas de recolección de datos a medida para dispositivos portátiles como Palm Pilot, para dar soporte a sus operaciones en los tres países.",
-                    "Desarrollé sistemas a medida para recolectar datos en dispositivos Palm Pilot, alineados con el negocio de provisión de equipamiento de la empresa, entregando herramientas de recolección de datos funcionales que dieron soporte a las operaciones en varios países."
+                    "Reduje a menos de 5 minutos el tiempo de monitoreo de más de 40 servidores por conexión dial-up."
                 ],
-                "techs": "Visual Basic 6, SQL Server, Microsoft Access."
-            },
-            {
-                "company": "DayCom",
-                "position": "Soporte de Sistemas y Desarrollador",
-                "dates": {
-                    "from": "2000-12",
-                    "to": "2001-03"
-                },
-                "description": [
-                    "Esta empresa, subsidiaria de Offnet S.p.A. de Italia y luego renombrada Offnet Argentina S.A., se dedicaba a negocios de telecomunicaciones, con el mantenimiento de los servicios 112 y 114 de Telecom como su proyecto principal. Monitorear más de 40 servidores llevaba demasiado tiempo sobre conexiones dial up, y el equipo enfrentaba una alta demanda de recursos entre soporte y herramientas internas.",
-                    "Desarrollé una solución cliente/servidor que redujo el tiempo de monitoreo de más de 40 servidores a menos de 5 minutos sobre dial up, mejorando significativamente la eficiencia del monitoreo para el mantenimiento crítico de estos servicios.",
-                    "Fui contratado como programador, pero debido a la alta demanda de recursos pasé al área de Soporte Técnico, aunque seguí construyendo sistemas internos de mantenimiento y administración en servidores UNIX (IVR) y Windows NT 4, y aprendí a instalar un sistema IVR desde cero."
-                ],
-                "techs": "ANSI C, Bash scripting, Administración Unix."
+                "techs": "Visual Basic 6, SQL Server, Microsoft Access, ANSI C, Bash scripting, administración Unix."
             }
+        ],
+        "projects": [
+            "[b]Laravel Cloudflare Turnstile[/b] (paquete open-source): aporté una corrección en la validación de respuestas, publicada en la versión v3.0.4 (PR #70).",
+            "[b]resume.matiasperrone.com:[/b] sitio bilingüe (inglés/español) de CV y reservas construido con Next.js y Bun, con descarga en PDF, metadatos SEO y un calendario de disponibilidad; desplegado con Nginx, PM2 y Laravel Forge.",
+            "[b]php-doc:[/b] visor web de tres paneles y sin dependencias para el Manual de PHP completo (11.794 páginas), con contenidos, índice y búsqueda, más un generador en PHP para sus datos.",
+            "[b]horarios-trenes:[/b] PWA offline-first con los horarios de los trenes de Buenos Aires, con la estación más cercana por geolocalización, favoritos y una herramienta en Python que extrae los horarios del PDF oficial.",
+            "[b]time-zone-comparizon:[/b] PWA instalable que convierte la hora de Argentina a las zonas horarias de Estados Unidos, con manejo automático del horario de verano mediante Intl.DateTimeFormat.",
+            "[b]iCalEasyReader:[/b] parser de iCalendar en PHP que procesa feeds de Google, Microsoft y Airbnb, incluidos tokens no estándar.",
+            "[b]Librerías anteriores:[/b] jReportTable (plugin de tablas para jQuery, independiente de los datos, con paginado, filtros y carga por Ajax), BitPagos PHP SDK (cliente REST para una pasarela de pagos cripto) y un TinyMCE Image Manager para CodeIgniter."
         ],
         "translation": {
             "from": "desde",
@@ -969,7 +834,9 @@
             "Present": "Presente",
             "techs": "Tecnologías",
             "Technologies": "Tecnologías",
-            "Databases": "Bases de datos"
+            "Databases": "Bases de datos",
+            "core skills": "habilidades principales",
+            "open-source and personal projects": "proyectos open-source y personales"
         },
         "metadata": {
             "title": "CV de Matias Perrone",
